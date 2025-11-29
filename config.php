@@ -24,4 +24,12 @@ if (!$conn) {
     // Em produção, evite mostrar o erro completo ao usuário.
     die("Falha na conexão: " . mysqli_connect_error());
 }
+$servename = "localhost";
+$username = "root";
+$password = "";
+$bdname = "conexao_estagios";
+
+
+$conn = mysqli_connect($servename, $username, $password, $bdname);
+
 ?>
